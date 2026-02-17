@@ -1,0 +1,17 @@
+# streamlit
+# langchain
+# langchain-groq
+# openai-whisper
+# torch
+# gtts
+# streamlit-audiorec
+# numpy
+# scipy
+
+streamlit
+langchain
+langchain-groq
+gtts
+streamlit-audiorec
+SpeechRecognition
+pydub
